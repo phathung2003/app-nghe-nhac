@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/album_item"
+    app:cardCornerRadius="10dp"
+    app:cardElevation="10dp"
+    android:layout_width="150dp"
+    android:layout_height="230dp"
+    android:layout_margin="10dp">
+
+    <RelativeLayout
+        android:id="@+id/relative_Album"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <ImageView
+            android:id="@+id/album_image"
+            android:layout_width="match_parent"
+            android:layout_height="170dp"
+
+            android:layout_alignParentTop="true"
+            android:src="@drawable/music_note"
+            android:scaleType="centerCrop"
+            android:background="@color/album"/>
+        
+        <TextView
+            android:id="@+id/album_name"
+            android:layout_width="140dp"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/album_image"
+            android:text="@string/album_name"
+            android:textColor="@color/textPrimary"
+
+
+            android:gravity="center_horizontal"
+            android:layout_centerHorizontal="true"
+            android:layout_marginBottom="10dp"
+            android:layout_marginTop="10dp"
+            android:textStyle="bold"
+
+            android:focusable="true"
+            android:focusableInTouchMode="true"
+            android:singleLine="true"
+            android:scrollHorizontally="true"
+            android:ellipsize="marquee"
+            android:marqueeRepeatLimit ="marquee_forever"/>
+
+
+
+        <TextView
+            android:id="@+id/album_artist"
+            android:layout_width="140dp"
+            android:layout_height="wrap_content"
+
+            android:paddingBottom="10dp"
+            android:layout_alignParentBottom="true"
+            android:text="@string/author"
+            android:textColor="@color/unselected"
+
+
+            android:gravity="center_horizontal"
+            android:layout_centerHorizontal="true"
+            android:layout_marginBottom="10dp"
+
+            android:focusable="true"
+            android:focusableInTouchMode="true"
+            android:singleLine="true"
+            android:scrollHorizontally="true"
+            android:ellipsize="marquee"
+            android:marqueeRepeatLimit ="marquee_forever"/>
+
+    </RelativeLayout>
+
+</androidx.cardview.widget.CardView>

@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".ui.Activity.AlbumDetailActivity"
+
+    android:background="@color/musicListBackground">
+
+
+    <!--Hình Bìa -->
+    <ImageView
+        android:id="@+id/albumPhoto"
+        android:layout_width="match_parent"
+        android:layout_height="300dp"
+
+        android:contentDescription="@string/des_album_detail_background"
+        android:scaleType="centerCrop"
+        android:src="@drawable/logo" />
+
+
+    <!--Hiệu ứng viền đen (Dưới)-->
+    <ImageView
+        android:id="@+id/gredient"
+        android:layout_width="match_parent"
+        android:layout_height="300dp"
+
+        android:contentDescription="@string/des_album_detail_gredient"
+        android:src="@drawable/gredient_player_bg" />
+
+
+    <!--Nút quay lại-->
+    <ImageView
+        android:id="@+id/backalbumPhoto"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+
+        android:layout_marginStart="10dp"
+        android:layout_marginTop="10dp"
+
+        android:contentDescription="@string/des_album_detail_back"
+        android:src="@drawable/back" />
+
+
+    <!--Hiển thị danh sách bài hát-->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/albumRecyclerView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+
+        android:layout_below="@id/albumPhoto"
+        android:layout_marginTop="10dp" />
+
+
+</RelativeLayout>

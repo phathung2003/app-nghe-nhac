@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:rotationY="360"
+    tools:context=".ui.Activity.IntroActivity">
+
+    <!--Hình logo-->
+
+
+    <!--Hiện chữ "Welcome to Gà Trà Ngon"-->
+    <!--Hiện tên đồ án (Dòng 1)-->
+
+    <ImageView
+        android:id="@+id/picture1Intro"
+        android:layout_width="312dp"
+        android:layout_height="349dp"
+        android:layout_alignParentStart="true"
+        android:layout_alignParentTop="true"
+        android:layout_marginStart="-57dp"
+        android:layout_marginTop="-61dp"
+        android:rotation="-180"
+        android:rotationX="180"
+        android:rotationY="180"
+        android:src="@drawable/canh_mai" />
+
+    <ImageView
+        android:id="@+id/picture2Intro"
+        android:layout_width="281dp"
+        android:layout_height="286dp"
+        android:layout_alignParentStart="true"
+        android:layout_alignParentTop="true"
+        android:layout_marginStart="68dp"
+        android:layout_marginTop="398dp"
+        android:layout_alignParentEnd="true"
+        android:rotation="188"
+        android:rotationX="180"
+        android:rotationY="180"
+        android:src="@drawable/canh_dao" />
+
+    <ImageView
+        android:id="@+id/logoIntro"
+        android:layout_width="200dp"
+        android:layout_height="200dp"
+
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="150dp"
+
+
+        android:contentDescription="@string/des_logo"
+        android:src="@drawable/logo" />
+
+    <TextView
+        android:id="@+id/title1Intro"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/logoIntro"
+        android:layout_centerHorizontal="true"
+        android:layout_centerVertical="true"
+        android:fontFamily="@font/blacksword"
+        android:text="@string/logo_name1"
+        android:textColor="@color/red"
+        android:textSize="40sp"
+        android:textStyle="bold" />
+
+
+    <!--Hiện tên đồ án (Dòng 2)-->
+    <TextView
+        android:id="@+id/title2Intro"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/title1Intro"
+        android:layout_centerHorizontal="true"
+        android:fontFamily="@font/dancing_script"
+        android:text="@string/logo_name2"
+        android:textColor="@color/textPrimary"
+        android:textSize="12sp"
+        android:textStyle="bold" />
+
+
+</RelativeLayout>

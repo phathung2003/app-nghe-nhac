@@ -1,0 +1,209 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="5dp"
+    tools:context=".Login_Register.LoginActivity">
+
+    <!--Border-->
+    <!--Upper Border-->
+    <ImageView
+        android:id="@+id/topBorder"
+        android:layout_width="155dp"
+        android:layout_height="100dp"
+
+        android:rotation="180"
+        android:scaleX="-1"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+
+        android:contentDescription="@string/des_upperBorder"
+        android:src="@drawable/border"/>
+
+
+    <!--Bottom Border-->
+    <ImageView
+        android:id="@+id/bottomBorder"
+        android:layout_width="155dp"
+        android:layout_height="100dp"
+        android:rotation="180"
+        android:scaleY="-1"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+
+        android:contentDescription="@string/des_bottomBorder"
+        android:src="@drawable/border"/>
+
+
+    <LinearLayout
+        android:id="@+id/logo"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+
+        android:layout_marginTop="10dp"
+        android:gravity="center"
+        android:orientation="vertical"
+        app:layout_constraintTop_toTopOf="@id/topBorder">
+
+
+        <!--Logo-->
+        <ImageView
+            android:layout_width="150dp"
+            android:layout_height="100dp"
+
+            android:contentDescription="@string/des_logo"
+            android:src="@drawable/logo" />
+
+
+        <!--Hiện tên đồ án (Dòng 1)-->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+
+            android:fontFamily="@font/blacksword"
+            android:text="@string/logo_name1"
+            android:textColor="@color/textPrimary"
+            android:textSize="35sp"
+            android:textStyle="bold" />
+
+
+        <!--Hiện tên đồ án (Dòng 2)-->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+
+            android:fontFamily="@font/dancing_script"
+            android:text="@string/logo_name2"
+            android:textColor="@color/red" />
+
+
+        <!--Hiện chữ: Đăng nhập-->
+        <TextView
+            android:id="@+id/textLogin"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+
+            android:layout_marginTop="20dp"
+
+            android:fontFamily="@font/dancing_script"
+            android:text="@string/login"
+            android:textColor="@color/textPrimary"
+            android:textSize="40sp"
+            android:textStyle="bold" />
+
+
+        <!--Ô đăng nhập (Email)-->
+        <EditText
+            android:id="@+id/inputData"
+            android:layout_width="fill_parent"
+            android:layout_height="50dp"
+
+            android:layout_marginTop="30dp"
+            android:layout_marginStart="10dp"
+            android:layout_marginEnd="10dp"
+
+            android:autofillHints=""
+            android:hint="@string/hint_data"
+            android:inputType="text"
+            android:textColor="@color/textPrimary"
+            android:textColorHint="@color/textPrimary" />
+
+
+        <!--Ô đăng nhập (Mật khẩu)-->
+        <EditText
+            android:id="@+id/inputLoginPassword"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+
+            android:layout_marginTop="10dp"
+            android:layout_marginStart="10dp"
+            android:layout_marginEnd="10dp"
+
+            android:autofillHints=""
+            android:hint="@string/hint_password"
+            android:inputType="textPassword"
+            android:textColor="@color/textPrimary"
+            android:textColorHint="@color/textPrimary" />
+
+
+        <!--Lỗi đăng nhập-->
+        <TextView
+            android:id="@+id/errorLogin"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+
+            android:layout_marginTop="10dp"
+            android:layout_marginStart="10dp"
+            android:layout_gravity="center_vertical"
+
+            android:text=""
+            android:textColor="@color/red"
+            android:visibility="gone"/>
+
+        <ProgressBar
+            android:id="@+id/loginProgress"
+            android:layout_width="wrap_content"
+            android:layout_height="48dp"
+            android:layout_marginTop="10dp" />
+
+
+        <!--Đăng nhập và Đăng ký-->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+
+            android:layout_marginTop="10dp"
+            android:gravity="center"
+            android:orientation="horizontal">
+
+
+            <!--Nút Login-->
+            <Button
+                android:id="@+id/buttonLogin"
+                android:layout_width="150dp"
+                android:layout_height="wrap_content"
+
+                style="@style/TextAppearance.AppCompat.Widget.Button.Borderless.Colored"
+                android:backgroundTint="@color/blue"
+
+                android:text="@string/login"
+                android:textColor="@color/textPrimary"
+                android:textSize="16sp" />
+
+
+            <!--Nút Register-->
+            <Button
+                android:id="@+id/buttonRegister"
+                style="@style/TextAppearance.AppCompat.Widget.Button.Borderless.Colored"
+                android:layout_width="150dp"
+
+                android:layout_height="wrap_content"
+                android:layout_marginStart="20dp"
+                android:backgroundTint="@color/buttonColor"
+
+                android:text="@string/register"
+                android:textColor="@color/textPrimary"
+                android:textSize="16sp" />
+
+
+        </LinearLayout>
+
+
+        <!--Quên mật khẩu-->
+        <TextView
+            android:id="@+id/forgetPassword"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+
+            android:layout_marginTop="10dp"
+            android:text="@string/login_forgetPassword"
+            android:textColor="?android:attr/textColorPrimary"
+            android:textSize="20sp" />
+
+
+    </LinearLayout>
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

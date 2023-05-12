@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="10dp">
+
+
+    <!--    Họ và tên-->
+    <EditText
+        android:id="@+id/editName"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:layout_marginTop="10dp"
+
+        android:hint="@string/hint_fullname"
+        android:inputType="textPersonName"
+        android:textColorHint="@color/black"
+        android:textColor="@color/textPrimary"
+        android:textSize="16sp" />
+
+
+    <!--    Ngày sinh-->
+    <LinearLayout
+        android:id="@+id/editBirthdayLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+
+
+            android:text="@string/birthday"
+            android:textColor="@color/textPrimary"
+            android:textColorHint="@color/black"
+
+            android:textSize="16sp" />
+
+        <Button
+            android:id="@+id/editBirthday"
+            style="?android:spinnerStyle"
+            android:layout_width="200dp"
+            android:layout_height="wrap_content"
+            android:onClick="openDateChoice"
+            android:paddingLeft="8dp"
+            android:text="Chọn ngày sinh"
+            android:textColor="@color/textPrimary"
+            android:textSize="16sp" />
+
+    </LinearLayout>
+
+
+    <!--    Số điện thoại-->
+    <EditText
+        android:id="@+id/editPhone"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+
+        android:layout_marginTop="8dp"
+        android:autofillHints=""
+        android:hint="@string/hint_phone"
+        android:inputType="phone"
+        android:textColorHint="@color/black"
+        android:textColor="@color/textPrimary"
+        android:textSize="16sp" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_gravity="center_vertical">
+
+        <!--Chữ: Giới tính-->
+        <TextView
+            android:id="@+id/textSex"
+            android:layout_width="wrap_content"
+            android:layout_height="48dp"
+            android:gravity="center"
+
+            android:text="@string/sex"
+            android:textColor="@color/textPrimary"
+            android:textSize="16sp" />
+
+        <RadioGroup
+            android:id="@+id/groupSex"
+            android:layout_width="wrap_content"
+            android:layout_height="48dp"
+            android:orientation="horizontal">
+
+            <!--Nam-->
+            <RadioButton
+                android:id="@+id/choiceMale"
+                android:layout_width="wrap_content"
+                android:layout_height="48dp"
+                android:checked="true"
+
+                android:text="@string/male"
+                android:textColor="@color/textPrimary"
+                android:textSize="16sp" />
+
+            <RadioButton
+                android:id="@+id/choiceFemale"
+                android:layout_width="wrap_content"
+                android:layout_height="48dp"
+                android:layout_marginStart="20dp"
+                android:checked="false"
+
+                android:text="@string/female"
+                android:textColor="@color/textPrimary"
+                android:textSize="16sp" />
+        </RadioGroup>
+    </LinearLayout>
+
+
+
+</LinearLayout>

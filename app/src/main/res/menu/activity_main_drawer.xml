@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:showIn="navigation_view">
+
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_home"
+            android:icon="@drawable/baseline_home_24"
+            android:title="Trang chủ" />
+
+        <item
+            android:id="@+id/nav_album"
+            android:icon="@drawable/album"
+            android:title="Album" />
+
+        <item
+            android:id="@+id/nav_favorite"
+            android:icon="@drawable/favorite"
+            android:title="Yêu thích" />
+
+        <item
+            android:id="@+id/nav_download"
+            android:icon="@drawable/download"
+            android:title="@string/download" />
+
+        <item
+            android:id="@+id/nav_login"
+            android:icon="@drawable/login"
+            android:title="@string/login" />
+
+        <item
+            android:id="@+id/nav_logout"
+            android:icon="@drawable/logout"
+            android:title="@string/logout" />
+
+        <item
+            android:id="@+id/nav_signup"
+            android:icon="@drawable/sign_up"
+            android:title="@string/register" />
+    </group>
+</menu>

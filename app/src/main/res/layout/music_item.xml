@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/audio_item"
+    android:layout_width="match_parent"
+
+    android:layout_height="90dp"
+    android:orientation="horizontal">
+
+    <!--        <TextView-->
+    <!--            android:id="@+id/song_id"-->
+    <!--            android:layout_width="50dp"-->
+    <!--            android:layout_height="50dp"-->
+    <!--            android:gravity="center"-->
+    <!--            android:text="10000"-->
+    <!--            android:textColor="@color/white"/>-->
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="2dp"
+        android:layout_alignParentBottom="true"
+        android:layout_toEndOf="@id/music_image"
+        android:background="@color/grey" />
+
+    <!--Avatar-->
+    <de.hdodenhof.circleimageview.CircleImageView
+        android:id="@+id/music_image"
+        android:layout_width="50dp"
+        android:layout_height="50dp"
+
+        android:layout_centerVertical="true"
+        android:layout_marginStart="10dp"
+        android:contentDescription="@string/background"
+        android:padding="5dp"
+        android:src="@drawable/music_note" />
+
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_toEndOf="@id/music_image"
+            android:layout_toStartOf="@id/more"
+            android:gravity="start|center"
+            android:orientation="vertical"
+            android:layout_marginStart="20dp"
+            android:layout_centerVertical="true">
+
+            <TextView
+                android:id="@+id/music_name"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+
+                android:text="@string/songName"
+                android:textColor="@color/textPrimary"
+                android:textSize="16sp"
+
+                android:singleLine="true" />
+
+            <TextView
+                android:id="@+id/music_author"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/author"
+                android:textColor="@color/textPrimary"
+
+                android:focusable="true"
+                android:focusableInTouchMode="true"
+                android:singleLine="true"
+                android:scrollHorizontally="true"
+                android:ellipsize="marquee"
+                android:marqueeRepeatLimit ="marquee_forever"/>
+
+            <TextView
+                android:id="@+id/music_date"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/author"
+                android:textColor="@color/textPrimary"
+                android:textSize="9sp"
+                android:singleLine="true"/>
+        </LinearLayout>
+
+        <ImageView
+            android:id="@+id/more"
+            android:background="@drawable/item_bogoc"
+            android:layout_marginEnd="20dp"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:contentDescription="@string/more"
+            android:padding="5dp"
+            android:layout_alignParentEnd="true"
+            android:layout_centerVertical="true"
+            android:src="@drawable/more" />
+
+
+
+
+</RelativeLayout>

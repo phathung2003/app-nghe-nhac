@@ -1,0 +1,139 @@
+<resources>
+    <string name="app_name">App nghe nhạc</string>
+    <string name="login">Đăng nhập</string>
+    <string name="logout">Đăng xuất</string>
+    <string name="register">Đăng ký</string>
+
+
+    <!--    Logo-->
+    <string name="logo_name1">Gà Trà Ngon{</string>
+    <string name="logo_name2">(Đặc sản lớp TH2130)</string>
+    <string name="des_logo">Logo đồ án</string>
+
+
+    <!--Trang album_Detail-->
+    <string name="des_album_detail_back">Nút quay lại (album_Detail)</string>
+    <string name="des_album_detail_background">Hình bìa (album_Detail)</string>
+    <string name="des_album_detail_gredient">Hiệu ứng bóng đen - Dưới (album_Detail)</string>
+
+
+    <!--Trang finish_Register-->
+    <string name="completed">Đăng ký thành công</string>
+    <string name="registerOutput">Error/Output here</string>
+    <string name="returnLogin">Quay lại trang đăng nhập</string>
+    <string name="des_finish_register">Hình - Dưới (finish_Register</string>
+
+
+    <!--Trang ìntro-->
+    <string name="introWelcome">WELCOME TO GÀ TRÀ NGON</string>
+
+
+    <!--    Form đăng nhập-->
+    <string name="hint_data">Email</string>
+    <string name="hint_password">Mật khẩu</string>
+    <string name="login_forgetPassword">Quên mật khẩu ?</string>
+
+
+    <!--    Form đăng ký-->
+    <string name="hint_fullname">Tên đăng nhập</string>
+    <string name="hint_birthday">Ngày sinh</string>
+    <string name="hint_phone">Số điện thoại</string>
+    <string name="hint_email">Email</string>
+    <string name="hint_repassword">Nhập lại mật khẩu</string>
+
+    <string name="sex">Giới tính</string>
+    <string name="male">Nam</string>
+    <string name="female">Nữ</string>
+
+
+    <!--    Content Description-->
+    <string name="des_back">Nút quay lại</string>
+
+    <string name="des_upperBorder">Khung trên</string>
+    <string name="des_bottomBorder">Khung dưới</string>
+
+
+    <string name="hint_search">Tìm kiếm</string>
+
+    <!--    Trang Info-->
+    <string name="fullname">Họ và tên: </string>
+    <string name="birthday">Ngày sinh: </string>
+    <string name="phone">Số điện thoại: </string>
+    <string name="email">Email: </string>
+    <string name="sexInfo">Giới tính: </string>
+    <string name="UID">UID: </string>
+    <string name="data">Test</string>
+
+    <!--    Dữ liệu mẫu-->
+    <string name="test_UID">UID: String UID Here</string>
+    <string name="test_name">User</string>
+    <string name="test_birthday">Ngày sinh: 01 / 01 / 2000</string>
+    <string name="test_phone">Số điện thoại: 0900000000</string>
+    <string name="test_email">email@example.com</string>
+    <string name="test_sex">Giới tính: Nam</string>
+
+
+    <!--    Trang Reset Password-->
+    <string name="resetPassword">Nhập email để khôi phục mật khẩu</string>
+    <string name="hint_resetPassword">Nhập email của bạn</string>
+    <string name="confirm">Xác nhận</string>
+
+    <!--    Music Item-->
+    <string name="background">Default Background</string>
+    <string name="songName">Song Name</string>
+    <string name="author">Author</string>
+    <string name="more">More</string>
+
+    <string name="delete">Xoá</string>
+    <string name="favoriteAdd">Thêm yêu thích</string>
+    <string name="favoriteDelete">Xóa yêu thích</string>
+    <!--    Music Player-->
+    <string name="Play_Pause">Play / Pause</string>
+
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="title_activity_maps">MapsActivity</string>
+
+    <!--Album Item-->
+    <string name="album_name">Album name</string>
+
+    <!--    Sort Option-->
+    <string name="sortOption">Sắp xếp theo</string>
+    <string name="sortName">Tên</string>
+    <string name="sortArtist">Tác giả</string>
+    <string name="sortDuration">Độ dài</string>
+    <string name="sortDate">Ngày cài</string>
+    <string name="sortSize">Kích thước file</string>
+
+    <!--    Drawer-->
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+    <string name="nav_header_desc">Navigation header</string>
+    <string name="desc_nav_header_main_card">Danh thiếp</string>
+    <string name="desc_nav_header_main_edit">Chỉnh sửa thông tin</string>
+
+    <!--    Yêu thích-->
+    <string name="favorite">Yêu thích</string>
+    <string name="favoriteEmpty">Hiện tại bạn chưa có bài yêu thích nào !</string>
+
+    <string name="download">Tải nhạc</string>
+
+    <!-- Intro Slider-->
+    <string name="welcome_desc">Trang Welcome</string>
+    <string name="next">NEXT</string>
+    <string name="back">BACK</string>
+    <string name="start">GOT IT</string>
+    <string name="skip">SKIP</string>
+
+    <string name="slide_1_title">Hello </string>
+    <string name="slide_1_desc">Đây là app nghe nhạc offline</string>
+
+    <string name="slide_2_title"></string>
+    <string name="slide_2_desc"></string>
+
+    <string name="slide_3_title"></string>
+    <string name="slide_3_desc"></string>
+
+    <string name="slide_4_title">Chúc bạn có trải nghiệm tuyệt vời</string>
+    <string name="slide_4_desc"></string>
+</resources>

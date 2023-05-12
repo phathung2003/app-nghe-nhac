@@ -1,0 +1,37 @@
+# Cấu hình Firebase thật, xem app/google-services.example.json
+google-services.json
+
+# Khóa ký ứng dụng và mật khẩu khóa
+*.jks
+*.keystore
+keystore.properties
+
+# Cấu hình riêng của từng máy
+local.properties
+
+# Gradle, kết quả build
+.gradle/
+build/
+.cxx/
+.externalNativeBuild/
+
+# File cài đặt
+*.apk
+*.aab
+
+# Android Studio
+.idea/
+*.iml
+captures/
+*.hprof
+
+# VS Code
+.vscode/
+
+# Log
+*.log
+
+# Hệ điều hành
+.DS_Store
+Thumbs.db
+desktop.ini

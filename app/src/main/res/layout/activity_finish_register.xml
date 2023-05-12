@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+
+    android:padding="10dp"
+
+    android:orientation="vertical"
+
+    tools:context=".Login_Register.FinishRegisterActivity">
+
+
+    <LinearLayout
+        android:id="@+id/linearLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+
+        android:orientation="vertical">
+
+
+        <!--Hiện chữ "Đăng ký thành công"-->
+        <TextView
+            android:id="@+id/reportHeader"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="30dp"
+
+            android:fontFamily="@font/dancing_script"
+            android:text="@string/completed"
+            android:textColor="@color/textPrimary"
+            android:textSize="30sp"
+            android:textStyle="bold" />
+
+
+        <!--Hiện lỗi-->
+
+
+        <!--Nút quay lại trang login-->
+        <TextView
+            android:id="@+id/errorText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+
+            android:layout_marginTop="30dp"
+
+            android:fontFamily="@font/sofia"
+            android:text="@string/registerOutput"
+            android:textColor="@color/textPrimary"
+            android:textSize="20sp" />
+
+        <Button
+            android:id="@+id/backToLogin"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="40dp"
+
+            android:backgroundTint="@color/buttonColor"
+            android:textColor="@color/textPrimary"
+            android:text="@string/returnLogin" />
+
+
+    </LinearLayout>
+
+
+    <!-- Hình nền - Dưới-->
+    <ImageView
+        android:layout_width="500dp"
+        android:layout_height="170dp"
+
+        android:layout_alignParentBottom="true"
+
+        android:contentDescription="@string/des_finish_register"
+        android:src="@drawable/flower" />
+
+
+</RelativeLayout>

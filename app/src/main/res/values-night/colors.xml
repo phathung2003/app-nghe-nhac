@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="background">#000000</color>
+    <color name="musicListBackground">#390827</color>
+    <color name="textPrimary">#FFFFFF</color>
+    <color name="buttonColor">#45163F</color>
+    <color name="unselected">#808080</color>
+    <color name="selected">#FF9DBA</color>
+    <color name="album">#454444</color>
+
+    <color name="buttonOption">#4D495F</color>
+    <color name="itemButton">#D6C2F9</color>
+    <color name="minimizeBar">#252037</color>
+
+</resources>

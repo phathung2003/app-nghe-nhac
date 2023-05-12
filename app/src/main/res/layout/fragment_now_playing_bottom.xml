@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    tools:context=".ui.Fragment.nowPlayingBottomFragment">
+
+
+    <RelativeLayout
+        android:id="@+id/cardBottomPlayer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/minimize_bogoc">
+
+        <de.hdodenhof.circleimageview.CircleImageView
+            android:id="@+id/artBottom"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+
+            android:layout_marginStart="5dp"
+
+            android:layout_centerVertical="true"
+            android:contentDescription="@string/background"
+            android:padding="5dp"
+            android:src="@drawable/music_note" />
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerVertical="true"
+            android:layout_marginStart="10dp"
+            android:layout_marginTop="10dp"
+            android:layout_marginEnd="10dp"
+            android:layout_marginBottom="10dp"
+            android:layout_toStartOf="@id/previousBottom"
+            android:layout_toEndOf="@id/artBottom"
+            android:gravity="start|center"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/titleBottom"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+
+                android:text="@string/songName"
+                android:textColor="@color/white"
+                android:textSize="16sp"
+
+                android:focusable="true"
+                android:focusableInTouchMode="true"
+                android:singleLine="true"
+                android:scrollHorizontally="true"
+                android:ellipsize="marquee"
+                android:marqueeRepeatLimit ="marquee_forever"/>
+
+            <TextView
+                android:id="@+id/authorBottom"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/author"
+                android:textColor="@color/white"
+
+                android:focusable="true"
+                android:focusableInTouchMode="true"
+                android:singleLine="true"
+                android:scrollHorizontally="true"
+                android:ellipsize="marquee"
+                android:marqueeRepeatLimit ="marquee_forever"/>
+        </LinearLayout>
+
+
+
+
+        <ImageView
+            android:id="@+id/nextBottom"
+            android:layout_width="30dp"
+            android:layout_height="30dp"
+
+            android:src="@drawable/next"
+            android:layout_alignParentEnd="true"
+            android:layout_centerVertical="true"
+            android:layout_marginEnd="15dp"/>
+
+        <com.google.android.material.floatingactionbutton.FloatingActionButton
+            android:id="@+id/playBottom"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/pause"
+            android:layout_toStartOf="@id/nextBottom"
+            android:layout_centerVertical="true"
+            android:layout_marginEnd="10dp"
+            app:fabSize="mini"/>
+
+        <ImageView
+            android:id="@+id/previousBottom"
+            android:layout_width="30dp"
+            android:layout_height="30dp"
+
+            android:src="@drawable/previous"
+            android:layout_toStartOf="@id/playBottom"
+            android:layout_centerVertical="true"
+            android:layout_marginEnd="10dp"/>
+
+
+
+
+
+
+
+    </RelativeLayout>
+
+
+
+</FrameLayout>

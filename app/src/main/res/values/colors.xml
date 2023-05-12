@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="Salmonpink">#F599A1</color>
+    <color name="Tiffanyblue">#ADDBCA</color>
+
+    <color name="blue">#2196F3</color>
+    <color name="purple">#302635</color>
+    <color name="transparent">#55FFFFFF</color>
+    <color name="red">#FF0000</color>
+    <color name="grey">#a9a9a9</color>
+    <color name="input">#E2DAD7</color>
+
+    <color name="subinfo">#d5dde6</color>
+
+    //mau cho nut nho trong intro slider
+    <array name="array_dot_active">
+        <item>@color/dot_light_screen1</item>
+        <item>@color/dot_light_screen2</item>
+        <item>@color/dot_light_screen3</item>
+        <item>@color/dot_light_screen4</item>
+    </array>
+    <color name="dot_light_screen1">#f98da5</color>
+    <color name="dot_light_screen2">#8cf9eb</color>
+    <color name="dot_light_screen3">#93c6fd</color>
+    <color name="dot_light_screen4">#e4b5fc</color>
+
+    <!-- dots active colors -->
+
+    <array name="array_dot_inactive">
+        <item>@color/dot_dark_screen1</item>
+        <item>@color/dot_dark_screen2</item>
+        <item>@color/dot_dark_screen3</item>
+        <item>@color/dot_dark_screen4</item>
+    </array>
+    <color name="dot_dark_screen1">#d1395c</color>
+    <color name="dot_dark_screen2">#14a895</color>
+    <color name="dot_dark_screen3">#2278d4</color>
+    <color name="dot_dark_screen4">#a854d4</color>
+
+
+    <!--Màu phông sáng tối-->
+    <color name="background">#FFFFFF</color>
+    <color name="musicListBackground">#C0C7CE</color>
+    <color name="textPrimary">#000000</color>
+    <color name="buttonColor">#A8C2DC</color>
+    <color name="unselected">#8C8282</color>
+    <color name="selected">#16035B</color>
+    <color name="album">#E3E2E2</color>
+
+    <color name="buttonOption">#FEEAE8</color>
+    <color name="itemButton">#B40120</color>
+
+    <color name="minimizeBar">#A854D4</color>
+    <color name="colorAccent">#FF4081</color>
+
+</resources>

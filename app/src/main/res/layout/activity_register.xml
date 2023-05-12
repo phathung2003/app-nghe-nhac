@@ -1,0 +1,217 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Login_Register.RegisterActivity"
+    android:orientation="vertical"
+    android:padding="10dp">
+
+    <!--    Nút quay lại-->
+    <ImageView
+        android:id="@+id/buttonRegisterBack"
+        android:layout_width="50dp"
+        android:layout_height="50dp"
+
+        android:contentDescription="@string/des_back"
+        android:src="@drawable/arrow_back"
+        app:tint="@color/textPrimary"/>
+
+
+    <!--    Chữ: Đăng ký-->
+    <TextView
+        android:id="@+id/textRegister"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+
+        android:layout_marginTop="10dp"
+        android:fontFamily="@font/dancing_script"
+        android:text="@string/register"
+        android:textColor="@color/textPrimary"
+        android:textSize="30sp"
+        android:textStyle="bold" />
+    <!--    app:layout_constraintTop_toBottomOf="@id/logo"-->
+
+    <!--    Họ và tên-->
+    <EditText
+        android:id="@+id/inputName"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:layout_marginTop="10dp"
+
+        android:autofillHints=""
+        android:hint="@string/hint_fullname"
+        android:inputType="textPersonName"
+        android:textColorHint="@color/textPrimary"
+        android:textColor="@color/textPrimary"
+        android:textSize="16sp" />
+
+
+    <!--    Ngày sinh-->
+    <LinearLayout
+        android:id="@+id/Birthday"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+
+
+            android:text="@string/birthday"
+            android:textColor="@color/textPrimary"
+
+            android:textSize="16sp" />
+
+        <Button
+            android:id="@+id/inputBirthday"
+            style="?android:spinnerStyle"
+            android:layout_width="200dp"
+            android:layout_height="wrap_content"
+            android:onClick="openDateChoice"
+
+            android:layout_marginLeft="8dp"
+            android:text="Chọn ngày sinh"
+
+            android:textColor="@color/textPrimary"
+            android:textSize="16sp" />
+
+    </LinearLayout>
+
+
+    <!--    Số điện thoại-->
+    <EditText
+        android:id="@+id/inputPhone"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+
+        android:layout_marginTop="8dp"
+        android:autofillHints=""
+        android:hint="@string/hint_phone"
+        android:inputType="phone"
+        android:textColorHint="@color/textPrimary"
+        android:textColor="@color/textPrimary"
+        android:textSize="16sp" />
+
+
+    <!--    Email-->
+    <EditText
+        android:id="@+id/inputEmail"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+
+        android:layout_marginTop="8dp"
+        android:autofillHints=""
+
+        android:hint="@string/hint_email"
+        android:inputType="textEmailAddress"
+        android:textColor="@color/textPrimary"
+        android:textColorHint="@color/textPrimary"
+        android:textSize="16sp" />
+
+
+
+    <!--    Mật khẩu-->
+    <EditText
+        android:id="@+id/inputRegisterPassword"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+
+        android:layout_marginTop="8dp"
+        android:autofillHints=""
+        android:hint="@string/hint_password"
+        android:inputType="textPassword"
+        android:textColorHint="?android:attr/textColorPrimary"
+        android:textColor="?android:attr/textColorPrimary"
+        android:textSize="16sp" />
+
+    <!--    Nhập lại mật khẩu-->
+    <EditText
+        android:id="@+id/inputRePassword"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+
+        android:layout_marginTop="8dp"
+        android:autofillHints=""
+        android:hint="@string/hint_repassword"
+        android:inputType="textPassword"
+        android:textColorHint="@color/textPrimary"
+        android:textColor="@color/textPrimary"
+        android:textSize="16sp" />
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_gravity="center_vertical">
+
+        <!--Chữ: Giới tính-->
+        <TextView
+            android:id="@+id/textSex"
+            android:layout_width="wrap_content"
+            android:layout_height="48dp"
+            android:gravity="center"
+
+            android:text="@string/sex"
+            android:textColor="@color/textPrimary"
+            android:textSize="16sp" />
+
+        <RadioGroup
+            android:id="@+id/groupSex"
+            android:layout_width="wrap_content"
+            android:layout_height="48dp"
+            android:orientation="horizontal">
+
+            <!--Nam-->
+            <RadioButton
+                android:id="@+id/choiceMale"
+                android:layout_width="wrap_content"
+                android:layout_height="48dp"
+                android:checked="true"
+
+                android:text="@string/male"
+                android:textColor="@color/textPrimary"
+                android:textSize="16sp" />
+
+            <RadioButton
+                android:id="@+id/choiceFemale"
+                android:layout_width="wrap_content"
+                android:layout_height="48dp"
+                android:layout_marginStart="20dp"
+                android:checked="false"
+
+                android:text="@string/female"
+                android:textColor="?android:attr/textColorPrimary"
+                android:textSize="16sp" />
+        </RadioGroup>
+    </LinearLayout>
+
+
+    <ProgressBar
+        android:id="@+id/process"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:visibility="gone"/>
+
+    <!--    Nút Đăng ký-->
+    <Button
+        android:id="@+id/buttonRegisterConfirm"
+        android:layout_width="120dp"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+
+
+        android:layout_marginTop="8dp"
+        android:backgroundTint="@color/buttonColor"
+        android:text="@string/register"
+        android:textColor="?android:attr/textColorPrimary"
+
+        android:textSize="16sp" />
+</LinearLayout>

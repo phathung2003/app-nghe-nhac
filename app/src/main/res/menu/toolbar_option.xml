@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+
+    <item
+        android:id="@+id/search"
+        app:actionViewClass="androidx.appcompat.widget.SearchView"
+        android:icon="@drawable/search"
+        android:title="@string/hint_search"
+        app:showAsAction="always" />
+
+    <item
+        android:id="@+id/sortOption"
+        android:checkableBehavior="all"
+        android:title="@string/sortOption"
+        app:showAsAction="collapseActionView">
+
+        <menu>
+
+            <group>
+                <item
+                    android:id="@+id/sortName"
+                    android:title="@string/sortName"
+                    app:showAsAction="never" />
+
+                <item
+                    android:id="@+id/sortArtist"
+                    android:title="@string/sortArtist"
+                    app:showAsAction="never" />
+
+                <item
+                    android:id="@+id/sortDate"
+                    android:title="@string/sortDate"
+                    app:showAsAction="never" />
+
+                <item
+                    android:id="@+id/sortDuration"
+                    android:title="@string/sortDuration"
+                    app:showAsAction="never" />
+            </group>
+
+
+        </menu>
+
+    </item>
+
+    <item
+        android:id="@+id/sortDirection"
+        android:title="A -> Z"
+        android:icon="@drawable/arrow_up"
+        app:showAsAction="always"
+        />
+
+
+</menu>
